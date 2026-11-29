@@ -31,7 +31,7 @@
       "url": "https://mrmeeyoung.github.io/",
       "name": "ORE (Oreoluwa Okikiade) · Mr. Nostalgia · Mr Meeyoung, Afrobeats Interpreter",
       "inLanguage": "en",
-      "dateModified": "2026-11-26",
+      "dateModified": "2026-11-29",
       "mainEntity": { "@id": "https://mrmeeyoung.github.io/#person" }
     },
     {
@@ -40,7 +40,7 @@
       "name": "Oreoluwa Okikiade",
       "givenName": "Oreoluwa",
       "familyName": "Okikiade",
-      "alternateName": ["ORE", "Mr. Nostalgia", "Mr Nostalgia", "Mr Meeyoung", "MrMeeyoung", "mrmeeyoung", "Mr_meeyoung"],
+      "alternateName": ["ORE", "Oreoluwa O.", "Mr. Nostalgia", "Mr Nostalgia", "Mr Meeyoung", "MrMeeyoung", "mrmeeyoung", "Mr_meeyoung"],
       "description": "Lagos-based Afrobeats interpreter and music curator, known as Mr. Nostalgia and online as Mr Meeyoung.",
       "jobTitle": ["Afrobeats interpreter", "Music curator", "Voice-over artist"],
       "knowsAbout": ["Afrobeats", "Nigerian music", "Music curation", "Voice-over"],
@@ -84,6 +84,17 @@
       "name": "WSOTS Foundation",
       "alternateName": "Warmhearted Spacers on the Street Empowerment Foundation",
       "url": "https://www.wsotsfoundation.ng/"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://mrmeeyoung.github.io/agbole-alhaji-ogedengbe.html#book",
+      "name": "Agbole Alhaji Ogedengbe",
+      "url": "https://mrmeeyoung.github.io/agbole-alhaji-ogedengbe.html",
+      "bookFormat": "https://schema.org/EBook",
+      "genre": "Literary fiction",
+      "datePublished": "2026-11-29",
+      "image": "https://mrmeeyoung.github.io/agbole-alhaji-ogedengbe-cover.jpg",
+      "author": { "@id": "https://mrmeeyoung.github.io/#person" }
     },
     {
       "@type": "MusicPlaylist",
@@ -170,6 +181,11 @@
   .btn.solid{background:var(--cream);color:var(--ink)}
   @media(max-width:720px){.cards{grid-template-columns:1fr}}
 
+  .book{display:grid;grid-template-columns:200px 1fr;gap:28px;align-items:center;margin-top:8px}
+  .book img{width:100%;height:auto;display:block;box-shadow:0 14px 30px rgba(0,0,0,.45);border-radius:2px}
+  .book .meta{font-size:11px;letter-spacing:.16em;text-transform:uppercase;opacity:.65;margin-bottom:12px}
+  @media(max-width:720px){.book{grid-template-columns:1fr}.book img{max-width:240px}}
+
   .open{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 28px;max-width:720px}
   .open span{font-size:11px;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--line);border-radius:999px;padding:7px 13px}
 
@@ -188,6 +204,7 @@
       <a href="#work">Work</a>
       <a href="#playlists">Playlists</a>
       <a href="#interview">Interview</a>
+      <a href="#stories">Stories</a>
       <a class="cta" href="#contact">Work with ORE</a>
     </nav>
   </div>
@@ -289,9 +306,25 @@
     </div>
   </section>
 
-  <section id="contact" class="alt">
+  <section id="stories" class="alt">
     <div class="wrap">
-      <div class="label"><i>06</i> Work with ORE</div>
+      <div class="label"><i>06</i> Stories</div>
+      <h2>Stories by Oreoluwa O.</h2>
+      <div class="book">
+        <a href="/agbole-alhaji-ogedengbe.html"><img src="agbole-alhaji-ogedengbe-cover.jpg" width="1200" height="1800" loading="lazy" alt="Cover of Agbole Alhaji Ogedengbe by Oreoluwa O."></a>
+        <div>
+          <h3 style="font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:500;font-size:30px;line-height:1.1;margin-bottom:8px">Agbole Alhaji Ogedengbe</h3>
+          <div class="meta">A story in seven chapters · Published 29 November 2026</div>
+          <p>A family compound between Akoka and Bariga. An old man's radiogram, a widow's moi-moi song, a boy who loved a girl with a gap tooth, and what is left when the agbole is gone. Free to read.</p>
+          <a class="btn solid" href="/agbole-alhaji-ogedengbe.html">Read the story</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="label"><i>07</i> Work with ORE</div>
       <h2>Let's bring them back, together.</h2>
       <div class="open">
         <span>Brand partnerships</span><span>Artist &amp; song campaigns</span><span>Spotify &amp; Apple Music campaigns</span><span>Voice-over</span><span>Brand events</span><span>Podcasts &amp; interviews</span><span>Music panels</span>
