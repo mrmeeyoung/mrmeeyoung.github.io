@@ -62,22 +62,45 @@
         "Mr Meeyoung"
       ],
       "url": "https://mrmeeyoung.github.io/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://mrmeeyoung.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Books",
+          "item": "https://mrmeeyoung.github.io/books.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Agbole Alhaji Ogedengbe",
+          "item": "https://mrmeeyoung.github.io/agbole-alhaji-ogedengbe.html"
+        }
+      ]
     }
   ]
 }
 </script>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/icon-512.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/site.css">
 <style>
-  :root{--rust:#8e3e26;--ink:#1c1310;--cream:#f3ead8;--paper:#f7f1e4;--text:#2a201b;--muted:#6f625a;--line:rgba(28,19,16,.14)}
+  :root{--rust:#8e3e26;--ink:#1c1310;--cream:#f3ead8;--paper:#f7f1e4;--text:#2a201b;--muted:#6f625a;--pline:rgba(28,19,16,.14)}
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth;scroll-padding-top:72px}
   body{background:var(--paper);color:var(--text);font-family:Literata,Georgia,serif;font-size:19px;line-height:1.75;-webkit-font-smoothing:antialiased}
   a{color:inherit}
   #progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--rust);z-index:10}
-  header.bar{position:sticky;top:0;z-index:5;background:var(--ink);color:var(--cream)}
-  header.bar .in{max-width:1040px;margin:0 auto;padding:0 22px;height:58px;display:flex;align-items:center;justify-content:space-between}
-  .logo{font-family:Anton,Impact,sans-serif;font-size:24px;letter-spacing:.04em;text-decoration:none}
-  header nav a{font-family:Inter,system-ui,sans-serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;margin-left:18px;opacity:.9}
-  .hero{text-align:center;padding:44px 22px 30px;border-bottom:1px solid var(--line)}
+  .hero{text-align:center;padding:44px 22px 30px;border-bottom:1px solid var(--pline)}
   .cover{display:block;width:min(340px,78vw);height:auto;margin:0 auto 30px;box-shadow:0 18px 40px rgba(28,19,16,.28),0 2px 6px rgba(28,19,16,.2);border-radius:2px;-webkit-user-drag:none;pointer-events:none}
   .eyebrow{font-family:Inter,system-ui,sans-serif;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--rust);font-weight:600}
   h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:clamp(38px,8vw,64px);line-height:1.02;letter-spacing:.01em;margin:12px 0 10px}
@@ -91,7 +114,7 @@
   #contents{max-width:640px;margin:0 auto;padding:40px 22px 10px}
   #contents h2{font-family:Inter,system-ui,sans-serif;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:12px}
   #contents ol{list-style:none}
-  #contents li a{display:flex;gap:16px;align-items:baseline;text-decoration:none;padding:12px 0;border-bottom:1px solid var(--line);font-family:"Cormorant Garamond",Georgia,serif;font-size:23px;font-weight:500}
+  #contents li a{display:flex;gap:16px;align-items:baseline;text-decoration:none;padding:12px 0;border-bottom:1px solid var(--pline);font-family:"Cormorant Garamond",Georgia,serif;font-size:23px;font-weight:500}
   #contents li a span{font-family:Inter,system-ui,sans-serif;font-size:12px;color:var(--rust);font-weight:600;min-width:18px}
   main.story{max-width:640px;margin:0 auto;padding:0 22px 40px;-webkit-user-select:none;user-select:none}
   .chapter{padding-top:64px}
@@ -103,7 +126,7 @@
   .story p.song{font-style:italic;text-align:center;font-size:1.05em;margin:1.4em 0;color:var(--rust)}
   .story p.shout{text-align:center;font-family:Anton,Impact,sans-serif;letter-spacing:.06em;font-size:1.4em;margin:1em 0}
   .story p.beat{font-style:italic}
-  .ch-nav{display:flex;justify-content:space-between;gap:10px;margin-top:34px;padding-top:16px;border-top:1px solid var(--line);font-family:Inter,system-ui,sans-serif;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+  .ch-nav{display:flex;justify-content:space-between;gap:10px;margin-top:34px;padding-top:16px;border-top:1px solid var(--pline);font-family:Inter,system-ui,sans-serif;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
   .ch-nav a{text-decoration:none;color:var(--rust);font-weight:600}
   .ch-nav a.mid{color:var(--muted);font-weight:500}
   #the-end{text-align:center;padding:60px 0 20px}
@@ -116,15 +139,50 @@
   #toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--cream);font-family:Inter,system-ui,sans-serif;font-size:13px;padding:10px 16px;border-radius:999px;opacity:0;transition:opacity .25s;pointer-events:none}
   @media(max-width:600px){body{font-size:18px}header nav a.hide-sm{display:none}}
   @media print{header.bar,#progress,.btns,.ch-nav{display:none}}
+  .preview{max-width:520px;margin:26px auto 0;padding:18px 20px;border-top:1px solid var(--pline);border-bottom:1px solid var(--pline)}
+  .preview blockquote{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:23px;line-height:1.35;color:var(--text)}
+  .preview figcaption{font-family:Inter,system-ui,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--rust);margin-top:10px;font-weight:600}
+
+  /* shared-site overrides for the light reading page */
+  #progress{z-index:60}
+  .hero{background:transparent;overflow:visible}
+  .hero h1{font-style:normal;font-weight:600;font-size:clamp(38px,8vw,64px);line-height:1.02;letter-spacing:.01em;margin:12px 0 10px;color:var(--text)}
+  .hero .eyebrow{color:var(--rust);opacity:1}
+  .hero p,.story p,#contents p{color:inherit;max-width:none}
+  .chapter h2,#contents h2,h1{font-style:normal;max-width:none}
+  .hero .btn{color:var(--ink);border-color:var(--ink);margin:0}
+  .hero .btn:hover,#the-end .btn:hover{background:rgba(28,19,16,.07);color:var(--ink)}
+  .btn.solid{background:var(--ink);color:var(--cream)}
+  .btn.solid:hover{background:var(--rust)!important;border-color:var(--rust);color:var(--cream)!important}
+  #the-end .btn{color:var(--ink);border-color:var(--ink);margin:0}
+  #the-end .btn.solid{color:var(--cream)}
+  .bcrumb{font-family:Inter,system-ui,sans-serif;font-size:12px;letter-spacing:.06em;color:var(--muted);text-align:left;max-width:1040px;margin:0 auto;padding:18px 22px 0}
+  .bcrumb ol{list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+  .bcrumb li+li::before{content:"/";margin-right:6px;opacity:.6}
+  .bcrumb a{text-decoration:none}
+  .dark{background:var(--ink);color:var(--cream)}
 </style>
 </head>
 <body>
 <div id="progress" aria-hidden="true"></div>
-<header class="bar"><div class="in">
-  <a class="logo" href="/" aria-label="ORE home">ORE</a>
-  <nav aria-label="Main"><a class="hide-sm" href="/#stories">Stories</a><a href="#contents">Contents</a></nav>
-</div></header>
+<a class="skip" href="#contents">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-logo" href="/" aria-label="ORE, home">ORE</a>
+    <nav class="site-nav" aria-label="Main"><a href="/music.html">Music</a><a href="/voice-over.html">Voice-over</a><a href="/books.html" aria-current="page">Books</a><a href="/who-is-ore.html">About</a><a class="cta" href="/work-with-ore.html">Work with ORE</a></nav>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-menu"><span class="txt">Menu</span><span class="bars" aria-hidden="true"></span></button>
+  </div>
+</header>
+<div class="menu-panel" id="site-menu" aria-hidden="true">
+  <div class="wrap">
+    <nav aria-label="Menu"><a class="big" href="/">Home<small>Start here</small></a><a class="big" href="/music.html">Music<small>TikTok, playlists, interview</small></a><a class="big" href="/voice-over.html">Voice-over<small>Campaigns, radio, the series</small></a><a class="big" href="/books.html" aria-current="page">Books<small>Free stories to read</small></a><a class="big" href="/who-is-ore.html">About<small>Who is ORE?</small></a><a class="big" href="/work-with-ore.html">Work with ORE<small>Bookings</small></a></nav>
+    <div class="menu-social"><a href="https://www.tiktok.com/@mrmeeyoung">TikTok</a><a href="https://www.instagram.com/mr_meeyoung/">Instagram</a><a href="https://x.com/mrmeeyoung">X</a><a href="https://www.youtube.com/@mrmeeyoung">YouTube</a><a href="https://open.spotify.com/playlist/3WrowQwNkGckv3W4ZqLz1E">Spotify</a><a href="https://www.instagram.com/themrvoiceover/">@themrvoiceover</a></div>
+    <a class="menu-mail" href="mailto:oreoluwameeyoung@gmail.com">oreoluwameeyoung@gmail.com</a>
+  </div>
+</div>
 
+
+<nav class="bcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/books.html">Books</a></li><li aria-current="page">Agbole Alhaji Ogedengbe</li></ol></nav>
 <div class="hero">
   <img class="cover" src="agbole-alhaji-ogedengbe-cover.jpg" width="1200" height="1800" alt="Cover of Agbole Alhaji Ogedengbe: a black-and-white painting of a Lagos family compound, with children playing football by the well, a woman carrying a tray of moi-moi, and an old man in a white cap sitting by the gate beside his radiogram" oncontextmenu="return false">
   <p class="eyebrow">A story in seven chapters</p>
@@ -132,6 +190,7 @@
   <p class="byline">by Oreoluwa O. (Mr. Nostalgia)</p>
   <p class="meta">First published <b><time datetime="2026-11-29">29 November 2026</time></b> &middot; about 24 minutes to read</p>
   <p class="blurb">A family compound on a narrow street between Akoka and Bariga. An old man&rsquo;s radiogram, a widow&rsquo;s moi-moi song, a boy who loved a girl with a gap tooth, and what is left when the agbole is gone.</p>
+  <figure class="preview"><blockquote>&ldquo;When Alhaji put on a record the whole agbole slowed down. Even mosquito would reduce.&rdquo;</blockquote><figcaption>From Chapter 1</figcaption></figure>
   <div class="btns">
     <a class="btn solid" href="#chapter-1">Start reading</a>
     <button class="btn" type="button" id="share">Share this story</button>
@@ -343,17 +402,42 @@
 <div id="the-end">
   <div class="fin">The End</div>
   <p>Thank you for reading. If this story took you back to a corridor, a song or a person, share it with someone who grew up in an agbole too.</p>
-  <div class="btns"><button class="btn solid" type="button" id="share2">Share this story</button><a class="btn" href="/">More from ORE</a></div>
+  <div class="btns"><button class="btn solid" type="button" id="share2">Share this story</button><a class="btn" href="/books.html">More books</a></div>
 </div>
 </main>
 
-<footer class="rights">
+<section class="rights" aria-label="Copyright">
   <div class="in">
     <p><b>Agbole Alhaji Ogedengbe</b> &copy; 2026 Oreoluwa O. (Oreoluwa Okikiade), also known as Mr. Nostalgia. All rights reserved.</p>
     <p>First published on this website on <time datetime="2026-11-29">29 November 2026</time>. This is a work of fiction. Names, characters and events are the author&rsquo;s imagination; any resemblance to real people is coincidental.</p>
     <p>No part of this story may be copied, reproduced, republished, adapted or shared as text, audio or video without the author&rsquo;s written permission. Sharing the link to this page is welcome. Permissions: <a href="mailto:oreoluwameeyoung@gmail.com">oreoluwameeyoung@gmail.com</a></p>
   </div>
+</section>
+<div class="dark"><section class="next" aria-label="Keep reading"><div class="wrap">
+  <h2>Keep reading</h2>
+  <div class="tiles">
+    <a class="tile" href="/the-groom-did-not-come.html"><span class="n">Short novel</span><span class="arrow" aria-hidden="true">&rarr;</span><div><b>The Groom Did Not Come</b><span class="d">The church was full. The bride was circling the block. The groom did not come.</span></div></a>
+    <a class="tile " href="/books.html"><span class="n">Explore</span><span class="arrow" aria-hidden="true">&rarr;</span><div><b>Books</b><span class="d">Free Lagos stories by Oreoluwa O. Start with The Groom Did Not Come.</span></div></a>
+    <a class="tile " href="/who-is-ore.html"><span class="n">Explore</span><span class="arrow" aria-hidden="true">&rarr;</span><div><b>About ORE</b><span class="d">Who is Mr. Nostalgia? Quick answers about ORE and Mr Meeyoung.</span></div></a>
+  </div>
+</div></section></div>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="/">ORE</a>
+        <p class="about">Oreoluwa Okikiade, known as Mr. Nostalgia and Mr Meeyoung. Lagos-based Afrobeats interpreter, music curator, voice-over artist and author.</p>
+        <a class="mail" href="mailto:oreoluwameeyoung@gmail.com">oreoluwameeyoung@gmail.com</a>
+      </div>
+      <div><h4>Explore</h4><ul><li><a href="/">Home</a></li><li><a href="/music.html">Music</a></li><li><a href="/voice-over.html">Voice-over</a></li><li><a href="/books.html">Books</a></li><li><a href="/who-is-ore.html">About ORE</a></li><li><a href="/work-with-ore.html">Work with ORE</a></li></ul></div>
+      <div><h4>Read</h4><ul><li><a href="/the-groom-did-not-come.html">The Groom Did Not Come</a></li><li><a href="/agbole-alhaji-ogedengbe.html">Agbole Alhaji Ogedengbe</a></li><li><a href="/books.html">All books</a></li></ul></div>
+      <div><h4>Follow</h4><ul><li><a href="https://www.tiktok.com/@mrmeeyoung" rel="me">TikTok</a></li><li><a href="https://www.instagram.com/mr_meeyoung/" rel="me">Instagram</a></li><li><a href="https://x.com/mrmeeyoung" rel="me">X</a></li><li><a href="https://www.youtube.com/@mrmeeyoung" rel="me">YouTube</a></li><li><a href="https://open.spotify.com/playlist/3WrowQwNkGckv3W4ZqLz1E" rel="me">Spotify</a></li><li><a href="https://www.instagram.com/themrvoiceover/" rel="me">@themrvoiceover</a></li></ul></div>
+    </div>
+    <div class="base"><span>&copy; <span data-year>2026</span> Oreoluwa Okikiade (ORE). All rights reserved.</span><a href="#contents">Contents &uarr;</a></div>
+  </div>
 </footer>
+<button class="to-top" type="button" aria-label="Back to top">&uarr;</button>
+<script src="/site.js" defer></script>
 <div id="toast" role="status"></div>
 
 <script>
