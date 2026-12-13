@@ -26,13 +26,11 @@
     top.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
   }
 
-  // browser bar colour: white in light mode, black in dark mode
+  // browser bar colour: always white
   document.querySelectorAll('meta[name="theme-color"]').forEach(function (m) { m.remove(); });
-  [['#ffffff', '(prefers-color-scheme: light)'], ['#0a0a0a', '(prefers-color-scheme: dark)']].forEach(function (t) {
-    var m = document.createElement('meta');
-    m.name = 'theme-color'; m.content = t[0]; m.media = t[1];
-    document.head.appendChild(m);
-  });
+  var tc = document.createElement('meta');
+  tc.name = 'theme-color'; tc.content = '#ffffff';
+  document.head.appendChild(tc);
 
   // current year in footer
   var y = document.querySelector('[data-year]');
